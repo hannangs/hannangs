@@ -44,4 +44,4 @@ in collaboration with a consulting firm.
 ## 📫 Contact
 - LinkedIn: [Hanna Ångström](https://www.linkedin.com/in/hanna-%C3%A5ngstr%C3%B6m-0a361512a)
 - Email: [hanna.angstrom@gmail.com](mailto:hanna.angstrom@gmail.com)
-- - Discord: [Slachie](https://discord.com/users/531066013593370625)
+- Discord: [Slachie](https://discord.com/users/531066013593370625)
